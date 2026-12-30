@@ -1,0 +1,17 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.5.5
+  m5stack/m5gfx:
+    component_hash: dd10a76822c1f05a750907b255239f16e67009359180889c030ff9a170ded48c
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.3.2
+direct_dependencies:
+- m5stack/m5gfx
+manifest_hash: fa0d1c26b865f9933b0aa9f23867eac18cb57a1becf1e2334140e0c34dc31f9a
+target: esp32s3
+version: 2.0.0
