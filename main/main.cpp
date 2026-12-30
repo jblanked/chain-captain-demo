@@ -1,5 +1,6 @@
 #include <M5Unified.hpp>
 #include "demo.h"
+#include "eh_agent.h"
 #include <esp_log.h>
 #include <freertos/FreeRTOS.h>
 #include <freertos/task.h>
@@ -8,6 +9,8 @@ static Demo demo;
 
 extern "C" void app_main()
 {
+    ESP_ERROR_CHECK(eh_agent_start());  // EspHub SDK: Hub connection, NVS, event loop
+    ESP_ERROR_CHECK(eh_manage_wifi());   // SDK owns Wi-Fi (saved networks)
     M5.begin();
     M5.Display.setBrightness(100);
     bool power_ok = M5.Power.setExtOutput(true); // power for chain ports

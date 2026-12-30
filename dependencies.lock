@@ -11,7 +11,8 @@ dependencies:
       type: service
     version: 0.3.2
 direct_dependencies:
+- idf
 - m5stack/m5gfx
-manifest_hash: fa0d1c26b865f9933b0aa9f23867eac18cb57a1becf1e2334140e0c34dc31f9a
+manifest_hash: de00fe0d6f5ab20ede8e9f4d0f244217680b54d6cf73e59652d38809d7ebd4ab
 target: esp32s3
 version: 2.0.0
