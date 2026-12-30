@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "esphub": {
+            "type": "http",
+            "url": "https://api.esphub.ai/mcp"
+        }
+    }
+}
